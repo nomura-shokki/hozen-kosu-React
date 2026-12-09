@@ -4,8 +4,8 @@
 *$py.class
 .vscode/
 .claude
-/docs
-CLAUDE.md
+docs
+/CLAUDE.md
 
 node_modules/  
 frontend/node_modules/  
